@@ -1,0 +1,36 @@
+[Aa]pp[Pp]ackages/
+[Dd]ebug/
+[Dd]ebugPublic/
+[Rr]elease/
+[Rr]eleases/
+x64/
+x86/
+[Aa][Rr][Mm]/
+[Aa][Rr][Mm]64/
+bld/
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+[Vv]isual[Ss]tudio[Ee]xplorer[Cc]ontent/
+
+# Visual Studio 2015/2017/2019/2022 cache and settings
+.vs/
+*.user
+*.userosscache
+*.sln.docstates
+
+# User-specific files
+*.rsuser
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# .NET Core
+project.lock.json
+project.fragment.lock.json
+artifacts/
+
+# Multi-platform app UI (MAUI)
+[Oo]bj/
+[Bb]in/

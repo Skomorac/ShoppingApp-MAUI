@@ -1,0 +1,58 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage
+    x:Class="ShoppingApp.MainPage"
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml">
+
+    <ScrollView>
+        <VerticalStackLayout
+            Padding="30"
+            HorizontalOptions="Center"
+            Spacing="20"
+            VerticalOptions="Center"
+            WidthRequest="400">
+            <Label
+                FontAttributes="Bold"
+                FontSize="32"
+                HorizontalOptions="Center"
+                Text="Prijavite se"
+                TextColor="#87FF63" />
+
+            <Border
+                Padding="10,0"
+                Stroke="#DDDDDD"
+                StrokeShape="RoundRectangle 15"
+                StrokeThickness="1">
+                <Entry
+                    BackgroundColor="Transparent"
+                    Placeholder="Korisničko ime"
+                    Text="{Binding Username}" />
+            </Border>
+
+            <Border
+                Padding="10,0"
+                Stroke="#DDDDDD"
+                StrokeShape="RoundRectangle 15"
+                StrokeThickness="1">
+                <Entry
+                    BackgroundColor="Transparent"
+                    IsPassword="True"
+                    Placeholder="Lozinka"
+                    Text="{Binding Password}" />
+            </Border>
+
+            <Button
+                BackgroundColor="#87FF63"
+                Command="{Binding LoginCommand}"
+                CornerRadius="15"
+                FontAttributes="Bold"
+                HeightRequest="55"
+                Text="ULAZ"
+                TextColor="Black" />
+
+            <ActivityIndicator IsRunning="{Binding IsBusy}" Color="#87FF63" />
+
+        </VerticalStackLayout>
+    </ScrollView>
+
+</ContentPage>
