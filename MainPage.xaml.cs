@@ -1,4 +1,5 @@
-﻿using ShoppingApp.Services;
+﻿using Microsoft.Maui.Storage;
+using ShoppingApp.Services;
 using ShoppingApp.ViewModels;
 
 namespace ShoppingApp
