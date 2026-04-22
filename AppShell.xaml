@@ -7,14 +7,19 @@
     xmlns:views="clr-namespace:ShoppingApp.Views"
     Shell.FlyoutBehavior="Flyout">
 
-    <!--  Prva stavka menija: Login  -->
-    <FlyoutItem Title="Prijava">
+    <FlyoutItem Title="Prijava" x:Name="LoginMenuItem">
         <ShellContent ContentTemplate="{DataTemplate local:MainPage}" Route="MainPage" />
     </FlyoutItem>
 
-    <!--  Druga stavka menija: Lista zadataka  -->
-    <FlyoutItem Title="Moja Lista">
+    <FlyoutItem Title="Moja Lista" x:Name="TasksMenuItem">
         <ShellContent ContentTemplate="{DataTemplate views:TasksPage}" Route="TasksPage" />
     </FlyoutItem>
 
+    <FlyoutItem Title="Registracija" x:Name="RegisterMenuItem">
+        <ShellContent ContentTemplate="{DataTemplate views:RegisterPage}" Route="RegisterPage" />
+    </FlyoutItem>
+
+    <FlyoutItem Title="Logout" x:Name="LogoutMenuItem">
+        <ShellContent ContentTemplate="{DataTemplate views:LogoutPage}" Route="LogoutPage" />
+    </FlyoutItem>
 </Shell>

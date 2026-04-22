@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage
+    x:Class="ShoppingApp.Views.RegisterPage"
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml">
+
+    <ScrollView>
+        <VerticalStackLayout
+            Padding="30"
+            HorizontalOptions="Center"
+            Spacing="20"
+            VerticalOptions="Center"
+            WidthRequest="400">
+            <Label
+                FontAttributes="Bold"
+                FontSize="32"
+                HorizontalOptions="Center"
+                Text="Registracija"
+                TextColor="#87FF63" />
+
+            <Border
+                Padding="10,0"
+                Stroke="#DDDDDD"
+                StrokeShape="RoundRectangle 15"
+                StrokeThickness="1">
+                <Entry
+                    x:Name="UsernameEntry"
+                    BackgroundColor="Transparent"
+                    Placeholder="Korisničko ime" />
+            </Border>
+
+            <Border
+                Padding="10,0"
+                Stroke="#DDDDDD"
+                StrokeShape="RoundRectangle 15"
+                StrokeThickness="1">
+                <Entry
+                    x:Name="EmailEntry"
+                    BackgroundColor="Transparent"
+                    Placeholder="Email"
+                    Keyboard="Email" />
+            </Border>
+
+            <Border
+                Padding="10,0"
+                Stroke="#DDDDDD"
+                StrokeShape="RoundRectangle 15"
+                StrokeThickness="1">
+                <Entry
+                    x:Name="PasswordEntry"
+                    BackgroundColor="Transparent"
+                    IsPassword="True"
+                    Placeholder="Lozinka" />
+            </Border>
+
+            <Button
+                BackgroundColor="#87FF63"
+                CornerRadius="15"
+                FontAttributes="Bold"
+                HeightRequest="55"
+                Text="REGISTRUJ SE"
+                TextColor="Black"
+                Clicked="OnRegisterClicked" />
+
+            <Label x:Name="ErrorLabel" TextColor="Red" IsVisible="False" />
+        </VerticalStackLayout>
+    </ScrollView>
+
+</ContentPage>
